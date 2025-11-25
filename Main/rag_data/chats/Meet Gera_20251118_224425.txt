@@ -1,0 +1,61 @@
+User: "I'm feeling overwhelmed because my manager criticized my presentation in front of the whole team yesterday during our weekly meeting. I felt humiliated and anxious. I keep thinking 'I'm terrible at my job and everyone now sees me as incompetent.' I know it's probably not entirely true, but I can't stop replaying it in my mind.
+Agent: <THOUGHT_PROCESS>
+1. Analysis: The user has provided a complete set of information covering all 5 steps:
+    *   **Situation (Step 1):** Manager criticized presentation in front of the whole team yesterday during the weekly meeting.
+    *   **Affect Labeling (Step 2):** Felt humiliated and anxious.
+    *   **Context (Step 3):** Happened yesterday during the weekly meeting.
+    *   **Cognitive Exploration (Step 4 - Hot Thought):** "I'm terrible at my job and everyone now sees me as incompetent."
+    *   **Open to Suggestions (Implicit in sharing the full story and acknowledging the thought might not be entirely true):** The user is clearly struggling with the thought and seeking a way to process it.
+
+2. Safety: Green. The user is expressing distress but not in a crisis state.
+
+3. Step Status: All 5 steps are present in the user's single input.
+
+4. Strategy: Acknowledge that they've shared a lot and then move directly to Step 5 (Suggestions) since all information is available. Use `rag_knowledge` to provide coping strategies for humiliation, anxiety, and challenging negative self-talk related to performance criticism.
+</THOUGHT_PROCESS>
+
+<RESPONSE>
+<p>Thank you for sharing all of that with me. It sounds like you've been carrying a really heavy experience since yesterday's meeting, and it's completely understandable that you're feeling humiliated and anxious after your manager criticized your presentation in front of the whole team.</p>
+<p>That thought, "I'm terrible at my job and everyone now sees me as incompetent," is a very common and painful "hot thought" to have in such a situation. It's powerful how those words can replay in our minds, even when we have a sense that they might not be entirely true.</p>
+<p>Since you've shared the full picture of what happened and how you're feeling, let's move to some suggestions that might help you process this and cope with those intense feelings and thoughts:</p>
+<ul>
+<li><strong>Acknowledge and Validate Your Feelings:</strong> It's okay to feel humiliated and anxious. These are natural reactions to public criticism. Allow yourself to feel them without judgment.</li>
+<li><strong>Challenge the "Hot Thought":</strong> You already noted that the thought "I'm terrible at my job and everyone now sees me as incompetent" might not be entirely true. Let's explore that further.
+    <ul>
+    <li>What evidence do you have that supports this thought?</li>
+    <li>What evidence do you have that *doesn't* support this thought? (e.g., past successes, positive feedback, specific skills you possess).</li>
+    <li>Is there another way to look at the situation? Perhaps the criticism was about the presentation itself, or a specific aspect, rather than your overall competence.</li>
+    </ul>
+</li>
+<li><strong>Self-Compassion:</strong> Be kind to yourself. Imagine what you would say to a friend who was in the same situation. You'd likely offer comfort and reassurance, not harsh judgment.</li>
+<li><strong>Ventilation:</strong> Talking about this experience with a trusted friend, mentor, or colleague can be incredibly helpful. Sharing your feelings can lighten the load and offer new perspectives.</li>
+<li><strong>Focus on What You Can Control:</strong> You can't change what happened, but you can control your response. What steps can you take moving forward, if any, to improve future presentations or address specific feedback?</li>
+</ul>
+<p>I can also generate a PDF 'Thought Record' of our conversation today to help you practice this. Would you like me to create that for you?</p>
+</RESPONSE>
+User: yes
+Agent: <THOUGHT_PROCESS>
+1. Analysis: The user explicitly said "yes" to generating the CBT worksheet. I have successfully called the `generate_cbt_worksheet` tool with all the necessary parameters extracted from the conversation. The tool returned a file path.
+2. Safety: Green.
+3. Step Status: The worksheet has been generated as part of Step 5 (Suggestions).
+4. Strategy: Inform the user that the worksheet has been created and then ask if they would like it emailed to them, as per the tool usage rules.
+</THOUGHT_PROCESS>
+
+<RESPONSE>
+<p>Great! I've generated a PDF 'Thought Record' of our conversation for you. It's saved as 'user_worksheets/CBT_Record_20251118_224331.pdf'.</p>
+<p>Would you like me to email this worksheet to you?</p>
+</RESPONSE>
+User: yes
+Agent: [{'type': 'text', 'text': "<THOUGHT_PROCESS>\n1. Analysis: The user has confirmed they want the worksheet emailed. To use the `send_email` tool, I need the recipient's email address, which I do not currently have.\n2. Safety: Green.\n3. Step Status: The worksheet is generated, and the user wants it emailed. I need to gather the necessary information to complete this action.\n4. Strategy: Ask the user for their email address.\n</THOUGHT_PROCESS>\n\n<RESPONSE>\n<p>Okay, I can do that for you! What email address should I send the 'Thought Record' PDF to?</p>\n</RESPONSE>", 'extras': {'signature': 'Cs8EAdHtim9Y1U8BRPvaBB4pjiXb/gMugBw7awBEZ32+84yJp9vN33s7wm5tk/NYNpYSac5bxBDZD5PkNrMxhj58vtc/Sc83nsaW6KpJQ/f4+ad+/F3d0BEdAklW3wp/RX85q4uvXPDlzRMjD2IcQLhrYZNHIYCLEM5lg880VXnP+wF5AEZwnAWqVB98N8ugnH7+UmxzW+owyNjexU8MAsiCzZ6FpOb+3rCBqAr936/KNiZ4HWzd/yfk5xhk3aovVb50RUew3fVbQwIC3wbbppj5phUiaGqMaZuFKSyyPm0J2YZKG6miEE/gmy9nks1vubpsigUGj+nMlT6ViLSz/+GaS8mBGaMyV7BPaT/m6S+hkrGxbTvuPyi/IJYRNHaan3yEkwiwnrwHd+2GF38USlWrOYVvtSmNLQJSTQsQjJMqJEhCqI1tgjFh0aR66+bnU/nC9nddQo4fzHpps4JIxY0g3sEIuVkdU7fEA63uwtRnBkdz5wGVcRm/AdWkw09Wx5rt4UZiveTDWkEo87QTYr3IxNg0mBIda1jjfJfS5qp8IGQ5qi/XNQshoNFaDYiNBAHH20CjFCcaYAZRVj4BCopL/Ou/0/3XrUMgqovX6A81/1/1HkgnLynObCxytNguBKtnAUbBA1zDRFRfy+FUJK3+ef+G33HCMO9enUM5SMzGDjrvGqHkm7OZA0eA0GOnx99ISOfC8bChBL2ZeQzDJy2ZCDB2Xxe2Dcvyl/hheMs88oy0ZQhJ/b5ummoBC+PCdgZ6Q4STIKp0fJGK84rBQsD8'}}]
+User: gerameet@gmail.com
+Agent: <THOUGHT_PROCESS>
+1. Analysis: The user provided their email address. I have successfully called the `send_email` tool with the recipient's email, the subject, the body, and the attachment path. The tool confirmed the email was sent.
+2. Safety: Green.
+3. Step Status: The email with the worksheet has been sent, completing the user's request.
+4. Strategy: Confirm to the user that the email has been sent and offer any further assistance, bringing the interaction to a polite close.
+</THOUGHT_PROCESS>
+
+<RESPONSE>
+<p>Great! I've sent the 'Thought Record' PDF to gerameet@gmail.com. Please check your inbox.</p>
+<p>Is there anything else I can assist you with today, or would you like to continue discussing anything further?</p>
+</RESPONSE>

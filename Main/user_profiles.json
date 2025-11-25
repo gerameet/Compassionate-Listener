@@ -1,0 +1,57 @@
+{
+  "meow harsha": {
+    "email": "harsha@gmail.com",
+    "profile_summary": "Current Profile:\nNew user.\n\n**Identified Themes/Patterns:** Experiences physical discomfort, specifically backaches. Also exhibits profound grief and sadness over the loss of a beloved pet (Miss Cheekers), indicating a strong emotional attachment to animals. Grief is intensified by reminders and old memories.\n**Emotional Responses:** Physical pain (backache) is a trigger for feelings of frustration. Experiences deep sadness and heartbreak, specifically linked to the thought, \"I will never see her again.\"\n**Coping/Support Needs:** Responds to practical, self-management strategies for physical pain and associated emotional distress (e.g., stretching, breathing, posture adjustments). For grief, benefits from acknowledging feelings, talking to trusted people, maintaining a healthy lifestyle, and intentionally focusing on positive memories.",
+    "history_files": [
+      "meow harsha_20251118_212730.txt",
+      "meow harsha_20251118_213401.txt"
+    ]
+  },
+  "gollum": {
+    "email": "abhinav.raundhal@students.iiit.ac.in",
+    "profile_summary": "**Current Profile:**\nNew user. Emerging patterns include experiencing stress and frustration, particularly in project-related contexts. Key triggers for stress and frustration are identified as uncooperative teammates (lack of contribution) and personal struggles with project tasks. Stress manifests physically, notably as headaches. The user responds positively to structured breathing exercises (e.g., Square Breathing) for immediate relief and grounding during stressful episodes.",
+    "history_files": [
+      "gollum_20251118_214608.txt"
+    ]
+  },
+  "Meet Gera": {
+    "email": "gerameet@gmail.com",
+    "profile_summary": "**Current Profile:**\n**Emerging Pattern:** Experiences overwhelm and panic attacks, now clearly triggered by high-stakes performance situations (e.g., job interviews, deadlines, public evaluation) and external stressors like traffic, especially when time-sensitive. This leads to intense self-doubt and \"hot thoughts\" of being incompetent, failing, unreliable, or late, indicating a strong underlying performance anxiety.\n**Key Emotions:** Overwhelmed, Panic, Intense Anxiety, Distress, Humiliation.\n**Coping Focus:** Strategies now specifically target challenging negative \"hot thoughts\" (e.g., using 'Thought Records' to examine evidence), practicing self-compassion, validating feelings, focusing on controllable aspects, and incorporating immediate grounding techniques (e.g., 5-4-3-2-1, deep breathing) for acute panic. Practical task management, general mindfulness, and seeking support remain relevant.",
+    "history_files": [
+      "Meet Gera_20251118_223615.txt",
+      "Meet Gera_20251118_224425.txt",
+      "Meet Gera_20251118_224947.txt"
+    ]
+  },
+  "test_user_1": {
+    "email": "test@example.com",
+    "profile_summary": "New user. No known patterns yet.",
+    "history_files": []
+  },
+  "api_test_user": {
+    "email": "test@example.com",
+    "profile_summary": "New user. No known patterns yet.",
+    "history_files": []
+  },
+  "guest": {
+    "email": "germeet@gmail.com",
+    "profile_summary": "**Updated Profile:**\nUser consistently avoids personal therapeutic dialogue, primarily through direct RAG tool requests for factual information (intellectualization/deflection). Explicit emotional expression remains absent. Indirect communication of physical needs or discomfort via vague requests (e.g., \"exercises\") may also occur.",
+    "history_files": [
+      "guest_20251118_231136.txt",
+      "guest_20251118_231209.txt",
+      "guest_20251119_002406.txt",
+      "guest_20251119_003305.txt",
+      "guest_20251119_003846.txt"
+    ]
+  },
+  "1": {
+    "email": "deb",
+    "profile_summary": "New user. No known patterns yet.",
+    "history_files": []
+  },
+  "bisleri": {
+    "email": "gerameet@gmail.com",
+    "profile_summary": "New user. No known patterns yet.",
+    "history_files": []
+  }
+}

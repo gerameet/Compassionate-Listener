@@ -1,0 +1,10 @@
+*.pdf
+*.faiss
+*.npy
+*.pkl
+*.env
+.env*
+*.mp4
+*.db
+*.pyc
+Main/safety/gcp-service-key.json

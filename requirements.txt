@@ -1,0 +1,72 @@
+# --- Core & Web Frameworks ---
+fastapi[standard]
+uvicorn[standard]
+python-multipart
+streamlit
+pydantic
+requests==2.32.5
+python-dotenv
+click==8.1.8
+rich==14.2.0
+
+# --- LangChain & AI Agents (LMA Project) ---
+langgraph>=0.2.0
+langgraph-checkpoint-sqlite
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-huggingface>=0.1.0
+google-genai
+landingai-ade
+duckduckgo-search
+
+# --- Vector Store & Embeddings ---
+faiss-cpu
+sentence-transformers>=2.2.2
+
+# --- PDF & Document Processing ---
+pypdf
+PyMuPdf
+reportlab
+fpdf2
+
+# --- Media Generation & Manim (Esell Project) ---
+manim==0.19.0
+ManimPango==0.6.0
+av==13.1.0
+pillow==11.3.0
+gTTS==2.5.4
+pydub==0.25.1
+srt==3.5.3
+mutagen==1.47.0
+pycairo==1.28.0
+pyglet==2.1.9
+moderngl==5.12.0
+moderngl-window==3.1.1
+glcontext==3.0.0
+isosurfaces==0.1.2
+mapbox_earcut==1.0.3
+svgelements==1.9.6
+skia-pathops==0.8.0.post2
+screeninfo==0.8.1
+pyglm==2.8.2
+
+# --- Data Science & Utilities ---
+numpy==2.2.6
+scipy==1.15.3
+networkx==3.4.2
+beautifulsoup4==4.14.2
+tqdm==4.67.1
+decorator==5.2.1
+typing_extensions==4.15.0
+charset-normalizer==3.4.3
+urllib3==2.5.0
+certifi==2025.10.5
+idna==3.10
+soupsieve==2.8
+watchdog==6.0.0
+markdown-it-py==4.0.0
+mdurl==0.1.2
+cloup==3.0.8
+Pygments==2.19.2

@@ -1,0 +1,65 @@
+User: Hi 
+Agent: [{'type': 'text', 'text': "<THOUGHT_PROCESS>\n1. Analysis: The user has initiated the conversation with a simple greeting.\n2. Safety: Green.\n3. Step Status: None.\n4. Strategy: I need to start with Step 1, inviting them to share their situation.\n</THOUGHT_PROCESS>\n\n<RESPONSE>\n<text>\nHi there! I'm here to listen. Whenever you're ready, you can share what's been on your mind or what's causing you stress. There's no pressure, just an open space for you to express yourself.\n</text>\n</RESPONSE>", 'extras': {'signature': 'CtACAdHtim8dtmbkdCDeURmxUJR2XI8UiAVMjI0HL15j6GtF6J1fjxuOBoF6RQDtoliQB3zwrS8PB3S1QR+tzn1dTB8Ev/c4cJ8BE6vYA8XKI/w9ZpzZ8xLD1WM5EAaOmJaqMbqI4t344PmlZA6K8C/d2ilfZMD85S/TkbnLM/PK2z8brjVR12ObAxCTlEXkrf8cob1GQwYIfoq16efg4HLwxkg/7p+UV07Wz+eXk1T4ra+C3CujP+7hiFKQyZTwYNV1sH4FYyYu1B/M5JjqlI9SJrgxecP/kOewx3xxlnxpbyL1SCjeRJYSl6qO6WNbICL+ouk06HughnyHHMAkTveDqlAl9cRxRYj4zdB4zxP87oodqyx07hQ/28oj5ssYH+BSMi7a4fNbSc+tQ8qHSYb/PznsEQWHk52UoSISB+uDXTaBAtwuRCrclfGLoJDE1wRH'}}]
+User: I am feeling overwhelmed with a project
+Agent: [{'type': 'text', 'text': '<THOUGHT_PROCESS>\n1. Analysis: The user has shared their situation: feeling overwhelmed with a project. This completes Step 1.\n2. Safety: Green.\n3. Step Status: Step 1 (Situation) is complete.\n4. Strategy: Now we move to Step 2: Affect Labeling. I need to help them pinpoint a more specific emotion.\n</THOUGHT_PROCESS>\n\n<RESPONSE>\n<text>\nThank you for sharing that. It sounds like you\'re carrying a heavy load with this project.\n\n"Overwhelmed" is a really common feeling when things get tough. If you had to pick one or two more specific words to describe how you\'re feeling right now – maybe **frustrated**, **anxious**, **stressed**, **helpless**, or something else – what would they be?\n</text>\n</RESPONSE>', 'extras': {'signature': 'CtUCAdHtim+GdvE42cHhaBx1MILqEiGF7AG8w4ELkEoR8iX2G06khdcnFkIhLTwlvQ8lJzMbxGjzEzWFwPcL7FO2xYhGpu/R6PjrVFb+h/+2F1gKaSH+LlR4W9OuNqwN7QvePzVv37GYZwmUf5I9x8VqVMF2yrFWC6zMEwcDqr9xT6Vzn2NyEKmKmGj+7i8xR+SNYvinINkZWyGu7t/Qp5ak6AZ62zWtE05O5JTlT8pRPtesxTuhSiDTEVqXbNgrynEwKwYuO4GbYvlf0XJKEheeC5Dhnk1RldT3z5xoMp0UYIWWcJ4Sd1YEdgducWCGJcUtvYNaWT/KPkYdJ60yHBub95ebandLPcDzaPH4Dl69ZsODYLQqnbvKgakztkRWbQrUa1isNHUI1MekeUKfQjLTwsPUHBv1K4lEWqDU6L9x/3BlgNtcm9hO8tYPFCwAQWL+Emw7TYk='}}]
+User: frustrated
+Agent: [{'type': 'text', 'text': '<RESPONSE>\n<text>\n"Frustrated." That\'s a powerful word, and it makes a lot of sense given what you\'ve shared.\n\nTo help me understand a bit more, could you tell me a little about **when and where** this feeling of frustration tends to hit you the most? For example:\n\n- Is it when you\'re working on a particular part of the project?\n- Is it at a specific time of day?\n- Is there a particular trigger that makes you feel this way?\n</text>\n</RESPONSE>', 'extras': {'signature': 'CtYCAdHtim8WcboRZDGOSTSeP3KJ2NZC+QrIHi9/ZecmkzAd13w+ca4AIcJVKAdL7shhxtP8Fv5UlgyASiEOLNvb83NTsgLrtOcpN7SWf9a6YNWG0jUdahEUKFb/O2CwPztZ/mZkGflxlu1hn45AyO+Jiqg2+4J6j5uOPKcNGbTdBevzt1VJT3UI1o0sALvsrrf2N0iDEABfJGlVyZqOyHBN/DQ2gIrMn/3NXC8MySG5TeAfkTNfvBSPYwue+n8PqZC+Qt+q4JAIm/nvxWqQRgbBBV+XmotPeyPugHak1/UvOuBc0PG6s41PN6fUnzjIzxUL1tpsNPjwx/Bl1uwVR4EhyRbfLo44UdVq7EfnFBF04Y58tmv6Vj6U9dCjqQunuK9lwJDn5zpz8sugXFYpPj8p2B0fLJAAHGeAAF/s/qNKoZ+bUtuQrtUmtvxEeBq4xthpfHM8wb4k'}}]
+User: finishing a team project alone feels kindof taxing my teammate isnt wokring
+Agent: [{'type': 'text', 'text': '<THOUGHT_PROCESS>\n1. Analysis: The user has clearly articulated the context: they are frustrated because they are "finishing a team project alone" as their "teammate isn\'t working." This completes Step 3.\n2. Safety: Green.\n3. Step Status: Step 1 (Situation), Step 2 (Affect Labeling), and Step 3 (Context) are complete.\n4. Strategy: Now we move to Step 4: Cognitive Exploration. I need to help them identify the "Hot Thought" or internal narrative. I will ask what thoughts go through their mind when they realize they\'re doing the work alone.\n</THOUGHT_PROCESS>\n\n<RESPONSE>\n<text>\nAh, that makes perfect sense. It\'s incredibly frustrating to be in a team project and feel like you\'re carrying the whole load. It sounds like a really unfair situation.\n\nWhen you\'re in that moment, realizing you\'re doing all the work while your teammate isn\'t contributing, what thoughts typically go through your mind? What\'s the internal narrative or belief that pops up for you?\n</text>\n</RESPONSE>', 'extras': {'signature': 'CqYEAdHtim95C9NESjVIfHqUTIZeowQDinbN2phJjBEQ3rGL2pG5PUsEow6FQyTi1N0Ep7zHBh2DxVlxwiQTaLHXjOqGPffIjunlBRDVku07aZxM8lgC6GnDPrfMogW81pOxvzckYfwTVqHwlx2z5//h1UB1tksymP0NP97ciewh1w62EykYUgGiJgJDKI6w4Wpocw/957D1A6pQXlg6Y4bMWI2t6UE2/Od30SeqMhUNdn5qySXouJtbnakn5xOmBnZXlnAOk/l/hoIknPrpLKpXPh7aWjhNOVB4lifoAzU4p+nenjyW1yIHtdwV+YU9zarI5lf9/zuB4N/YYJGZI7HfgOM6r4R/nhXN3qAy6eyj8m7wg3+rIsGD3JW7ET7gGin7I1IT8ZmfLuLmhoEq3LY9gEPYj48affKKPnn0L5FoKiWkRkbLrZCmhNUN4ty7rScblUIz+LxjX1G0f6h657DKgLLeCvMtkQ1+rq6rNqKNaFupkyOZYNR1MPu3gvmUQzq9uFTI3dLhgZ/0loy3jyTh7lghfSZMB2rfQlbnS3k9iCsixj0V8UcDrJ0JcYV1JcrR0hnpE7KjEw97pKPy7zS0LY3C3DK/WaTEPLII+ZNf/few+dd7T965Oy20QzsRFQAcgJcPjcfbA/ooG4QiirBHQ4iIMhSKFMqnXlPicUMoGnD1XwZMbUEkM9ERlgPZeM8jQ5SpzCq5KHuo6ECVGFGV8SG00RAlWg=='}}]
+User: why did i choose this teammate
+Agent: <THOUGHT_PROCESS>
+1. Analysis: The user has identified their "Hot Thought": "why did i choose this teammate." This completes Step 4.
+2. Safety: Green.
+3. Step Status: Step 1 (Situation), Step 2 (Affect Labeling), Step 3 (Context), and Step 4 (Cognitive Exploration) are complete.
+4. Strategy: Now we move to Step 5: Suggestions. I will offer some coping strategies and psychoeducation. I will also offer the CBT worksheet tool.
+</THOUGHT_PROCESS>
+
+<RESPONSE>
+<text>
+"Why did I choose this teammate?" That's a very understandable thought to have when you're feeling let down and frustrated. It points to a sense of regret or perhaps even self-blame, which can add another layer to the stress you're already feeling.
+
+It's important to remember that while you might have chosen your teammate, you couldn't have predicted their lack of contribution. This situation isn't a reflection of your judgment, but rather a challenge you're facing due to external factors.
+
+Here are a couple of suggestions that might help you right now:
+
+*   **Acknowledge Your Feelings:** It's okay to feel frustrated, angry, or even disappointed. Suppressing these emotions can sometimes make them stronger. Allow yourself to feel them without judgment.
+*   **Focus on What You Can Control:** While you can't control your teammate's actions, you *can* control your own response. Can you communicate your concerns to your teammate directly, or perhaps to a supervisor if appropriate? Even small actions to regain a sense of control can be empowering.
+*   **Take a Short Break:** Sometimes, stepping away from the project for even 5-10 minutes can help clear your head. Try a quick walk, listen to a favorite song, or do some deep breathing. This can help you return to the task with a fresh perspective.
+
+I can also generate a PDF 'Thought Record' of our conversation today to help you practice this. Would you like me to create that for you?
+</text>
+</RESPONSE>
+User: yes
+Agent: 
+Agent: user_worksheets/CBT_Record_20251118_230448.pdf
+Agent: <THOUGHT_PROCESS>
+1. Analysis: The user said "yes" to generating the CBT worksheet. I have successfully called the `generate_cbt_worksheet` tool with the extracted information from our conversation. The tool returned a file path.
+2. Safety: Green.
+3. Step Status: Step 1, 2, 3, 4, and 5 are complete. The worksheet has been generated.
+4. Strategy: Now I need to offer to email the generated worksheet to the user, using the email address from the user context.
+</THOUGHT_PROCESS>
+
+<RESPONSE>
+<text>
+Great! I've generated a 'Thought Record' PDF for you.
+
+Would you like me to email this worksheet to you at germeet@gmail.com?
+</text>
+</RESPONSE>
+User: yes
+Agent: 
+Agent: Email sent to germeet@gmail.com (Attachment: user_worksheets/CBT_Record_20251118_230448.pdf).
+Agent: <THOUGHT_PROCESS>
+1. Analysis: The user said "yes" to emailing the worksheet. I have successfully called the `send_email` tool using the provided email address and the attachment path from the previous tool call.
+2. Safety: Green.
+3. Step Status: All steps are complete, and the worksheet has been sent.
+4. Strategy: I will confirm that the email has been sent and offer further assistance.
+</THOUGHT_PROCESS>
+
+<RESPONSE>
+<text>
+Your 'Thought Record' worksheet has been sent to germeet@gmail.com. Please check your inbox!
+
+I hope this tool helps you continue to process your thoughts and feelings. Remember, I'm here if you'd like to talk more or explore other strategies.
+</text>
+</RESPONSE>
